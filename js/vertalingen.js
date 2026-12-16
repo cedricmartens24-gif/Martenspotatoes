@@ -239,5 +239,25 @@ window.TRANSLATIONS = {
   "en": "Martens Potatoes – potato trade and handling in Maldegem",
   "fr": "Martens Potatoes – négoce et exportation de pommes de terre à Maldegem",
   "es": "Martens Potatoes – comercio y exportación de patatas en Maldegem"
+ },
+ "ck1": {
+  "en": "This website uses Google Analytics to count how many people visit it, and shows a Google map. Both place cookies from Google. Is that OK?",
+  "fr": "Ce site utilise Google Analytics pour compter le nombre de visiteurs et affiche une carte Google. Les deux placent des cookies de Google. Acceptez-vous ?",
+  "es": "Este sitio web utiliza Google Analytics para contar cuántas personas lo visitan y muestra un mapa de Google. Ambos colocan cookies de Google. ¿Está de acuerdo?"
+ },
+ "ck2": {
+  "en": "Accept",
+  "fr": "Accepter",
+  "es": "Aceptar"
+ },
+ "ck3": {
+  "en": "Decline",
+  "fr": "Refuser",
+  "es": "Rechazar"
+ },
+ "ck4": {
+  "en": "Cookie settings",
+  "fr": "Paramètres des cookies",
+  "es": "Configuración de cookies"
  }
 };

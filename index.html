@@ -111,7 +111,7 @@
       </div>
       <div class="mapwrap">
         <div class="mapbox">
-          <iframe title="Martens Potatoes in Google Maps" src="https://www.google.com/maps?q=Martens+Potatoes,+Butswervestraat+46,+9990+Maldegem&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe title="Martens Potatoes in Google Maps" data-src="https://www.google.com/maps?q=Martens+Potatoes,+Butswervestraat+46,+9990+Maldegem&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
           <a class="mapfb" href="https://www.google.com/maps/search/?api=1&amp;query=Martens+Potatoes+Butswervestraat+46+9990+Maldegem" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-i="map1">Bekijk in Google Maps</span></a>
         </div>
         <p class="maplink"><a href="https://www.google.com/maps/search/?api=1&amp;query=Martens+Potatoes+Butswervestraat+46+9990+Maldegem" target="_blank" rel="noopener noreferrer"><span data-i="map2">Open in Google Maps</span></a></p>
@@ -153,10 +153,18 @@
 </main>
 
 <footer>
-  <div class="wrap foot"><span>© Martens Potatoes · <span data-i="ft">Aardappelhandel en export</span></span> <a class="soc" href="https://www.facebook.com/profile.php?id=61579267596625" target="_blank" rel="noopener noreferrer" aria-label="Martens Potatoes op Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></div>
+  <div class="wrap foot"><span>© Martens Potatoes · <span data-i="ft">Aardappelhandel en export</span> · <button type="button" class="linkbtn" id="cookie-settings"><span data-i="ck4">Cookie-instellingen</span></button></span> <a class="soc" href="https://www.facebook.com/profile.php?id=61579267596625" target="_blank" rel="noopener noreferrer" aria-label="Martens Potatoes op Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></div>
 </footer>
+<div id="cookiebar" class="cookiebar" role="dialog" aria-label="Cookies" hidden>
+  <p><span data-i="ck1">Deze website gebruikt Google Analytics om te tellen hoeveel mensen ze bezoeken, en toont een Google-kaart. Beide plaatsen cookies van Google. Mag dat?</span></p>
+  <div class="ckbtns">
+    <button type="button" data-consent="granted"><span data-i="ck2">Accepteren</span></button>
+    <button type="button" data-consent="denied"><span data-i="ck3">Weigeren</span></button>
+  </div>
+</div>
 <script src="js/vertalingen.js"></script>
 <script src="js/site.js"></script>
+<script src="js/consent.js"></script>
 
 </body>
 </html>
