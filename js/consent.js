@@ -6,7 +6,7 @@
   Er wordt pas iets van Google geladen nadat de bezoeker op "Accepteren" klikt.
 */
 (function () {
-  var GA_ID = '';   // bv. 'G-ABCD123456'
+  var GA_ID = 'G-XN11FZTW0S';   // bv. 'G-ABCD123456'
 
   var KEY = 'mp-cookie-consent';
   var bar = document.getElementById('cookiebar');
